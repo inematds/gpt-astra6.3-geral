@@ -1,12 +1,12 @@
 # What does it cost to get it right? · Four AI models take the same test
 
-[![What does it cost to get it right? An AI model that cost 11 times as much got fewer answers right](guia/assets/banner-en.jpg)](https://inematds.github.io/gpt-astra6.3-geral/guia/en/)
+[![What does it cost to get it right? An AI model that cost 11 times as much scored lower](guia/assets/banner-en.jpg)](https://inematds.github.io/gpt-astra6.3-geral/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-This comparison tool helps you decide which AI model is worth paying for. It shows scores and costs per task side by side for GPT-6.3 Astra, Claude Opus 5.5, Claude Fable 5.2, and Gemini 4 Neon across four benchmarks published by OpenAI. Pick a benchmark, enter the number of tasks, and see the total cost right away. All you need is a browser. The numbers come from OpenAI, which makes Astra. INEMA organized the data and checked the math without rerunning the benchmarks.
+A comparison tool for anyone who pays for AI and wants to know which model is worth the price. It puts GPT-6.3 Astra, Claude Opus 5.5, Claude Fable 5.2, and Gemini 4 Neon side by side, showing each model’s score and cost per task on four benchmarks published by OpenAI. Choose a benchmark, enter the number of tasks, and see the total cost right away. All you need is a browser. The figures come from OpenAI, which makes Astra. INEMA organized the results and checked the math without rerunning the benchmarks.
 
 ## 📖 User guide
 
@@ -18,7 +18,7 @@ Open the comparison tool in your browser at https://inematds.github.io/gpt-astra
 
 ## Start by pasting this prompt into your AI tool
 
-Attach the spreadsheet [`kit/comparativo.csv` (in Portuguese)](kit/comparativo.csv) and paste this prompt.
+Attach the [`kit/comparativo.csv`](kit/comparativo.csv) spreadsheet (in Portuguese) and paste this prompt.
 
 ```text
 I'm attaching comparativo.csv, a spreadsheet with the scores and costs per task for four AI models across four tests. OpenAI published these figures in December 2026.
@@ -36,16 +36,16 @@ Use plain language.
 
 ## Limitations
 
-- The numbers come from OpenAI's announcement. OpenAI chose the benchmarks, and we show four of the nine.
+- The figures come from OpenAI’s announcement. OpenAI chose the benchmarks, and we show four of the nine.
 - The price is the average cost per task for each benchmark. Your task may cost more or less.
-- Pay-per-use costs and subscription prices are calculated differently.
-- The AA Intelligence Index reports scores in points. A score is measured on a different scale from the percentage of correct answers.
+- Usage costs and subscription fees are calculated separately.
+- The AA Intelligence Index reports scores in points rather than as percentages of correct answers.
 
 ---
 
 ## Technical setup
 
-You need a browser. To run the tool locally, you also need `git` and Python 3. No API key is required.
+You’ll need a browser. To run the tool locally, you’ll also need `git` and Python 3. No API key is required.
 
 ```sh
 git clone https://github.com/inematds/gpt-astra6.3-geral.git
@@ -55,26 +55,26 @@ python3 -m http.server 8091 --bind 127.0.0.1
 
 Open http://127.0.0.1:8091/kit/
 
-| File | What it is |
+| File | What it contains |
 |---|---|
-| `kit/index.html` | The comparison tool shows the benchmark, task count, score, and cost |
-| `kit/comparativo.csv` | All 16 results with the benchmark, model, score, and cost in US dollars per task |
-| `guia/` | This guide in three languages |
+| `kit/index.html` | The comparison tool, with the benchmark, task count, score, and total cost |
+| `kit/comparativo.csv` | All 16 results, with the benchmark, model, score, and US$ per task |
+| `guia/` | This explanation in three languages |
 
-To test it, select "Programação no computador (Terminal-Bench 4.1)" and enter 10 tasks. You can also check the results using the spreadsheet.
+The kit interface is in Portuguese. To test it, select “Programação no computador (Terminal-Bench 4.1)” and enter 10 tasks. You can also check the spreadsheet with this command.
 
 ```sh
 python3 -c "import csv; [print(r['modelo'], r['nota'], round(float(r['USD_por_tarefa'])*10, 2)) for r in csv.DictReader(open('kit/comparativo.csv')) if 'Terminal' in r['teste']]"
 ```
 
-Expected results: Astra 67.3 e 44.0; Opus 65.8 e 143.0; Fable 65.8 e 499.8; Gemini 61.2 e 58.2.
+Expected results: Astra 67.3 and 44.0; Opus 65.8 and 143.0; Fable 65.8 and 499.8; Gemini 61.2 and 58.2.
 
 ## The process from start to finish
 
 1. 🧠 Choose the benchmarks and copy the scores and prices from the announcement · `kit/comparativo.csv`
-2. ⚙️ Multiply the cost per task by the number of tasks and identify the highest score and lowest cost · `kit/index.html`
-3. ⚙️ Check the math · Test command above
-4. 🤖 Use your AI tool to compare models for your own needs · Prompt above
-5. 🧠 Do the same work with two AI models and record what each got right and how many minutes you spent making corrections
+2. ⚙️ Multiply the cost per task by the number of tasks and identify the highest score and lowest total cost · `kit/index.html`
+3. ⚙️ Check the math · test command above
+4. 🤖 Use your AI tool to build a comparison for your own use case · prompt above
+5. 🧠 Run the same task on two AI models and record what each got right and how many minutes you spent making corrections
 
-Build it from scratch with the [PLAYBOOK](PLAYBOOK.en.md) · Source: [OpenAI announcement](https://openai.com/index/introducing-gpt-6-3-astra/)
+Build it from scratch with the [PLAYBOOK](PLAYBOOK.en.md) · Source: [OpenAI’s announcement](https://openai.com/index/introducing-gpt-6-3-astra/)

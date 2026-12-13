@@ -1,24 +1,26 @@
 # ¿Cuánto cuesta acertar? · Cuatro IA en la misma prueba
 
-[![¿Cuánto cuesta acertar? Una IA 11 veces más cara acertó menos](guia/assets/banner-es.jpg)](https://inematds.github.io/gpt-astra6.3-geral/guia/es/)
+[![¿Cuánto cuesta acertar? Una IA que costaba 11 veces más acertó menos](guia/assets/banner-es.jpg)](https://inematds.github.io/gpt-astra6.3-geral/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-Un comparador para quienes pagan por usar IA y quieren saber cuál vale lo que cuesta. Compara GPT-6.3 Astra, Claude Opus 5.5, Claude Fable 5.2 y Gemini 4 Neon según su puntaje y su precio por tarea en cuatro pruebas publicadas por OpenAI. Elige la prueba, ingresa la cantidad de tareas y ve el costo al instante. Solo necesitas un navegador. Las cifras son de OpenAI, la empresa que desarrolla Astra. INEMA organizó los datos y verificó los cálculos, pero no repitió las pruebas.
+Un comparador para quienes pagan por usar IA y quieren saber cuál vale lo que cuesta. Compara GPT-6.3 Astra, Claude Opus 5.5, Claude Fable 5.2 y Gemini 4 Neon. Muestra el puntaje y el precio por tarea en cuatro pruebas publicadas por OpenAI. Tú eliges la prueba, ingresas la cantidad de tareas y ves el costo al instante. Para usarlo, solo necesitas un navegador. Los datos vienen de OpenAI, la empresa que creó Astra. INEMA organizó los datos y verificó los cálculos, pero no repitió las pruebas.
 
 ## 📖 Guía de uso
 
 Guía completa: **https://inematds.github.io/gpt-astra6.3-geral/guia/es/**
 
-Abre el comparador en tu navegador: https://inematds.github.io/gpt-astra6.3-geral/kit/
+Abre el comparador en el navegador: https://inematds.github.io/gpt-astra6.3-geral/kit/
+
+El kit está en portugués.
 
 <!-- VIDEO: gpt-astra6.3-geral -->
 
-## Empieza pegando esta solicitud en tu IA
+## Empieza pegando este pedido en tu IA
 
-Adjunta la hoja de cálculo [`kit/comparativo.csv`](kit/comparativo.csv) (en portugués) y pega lo siguiente:
+Adjunta la hoja de cálculo [`kit/comparativo.csv`](kit/comparativo.csv) (en portugués) y pega:
 
 ```text
 Adjunto la hoja de cálculo comparativo.csv con la puntuación y el costo por tarea de cuatro IA en cuatro pruebas. OpenAI publicó estos datos en diciembre de 2026.
@@ -36,16 +38,16 @@ Usa un lenguaje sencillo.
 
 ## Límites
 
-- Las cifras vienen del anuncio de OpenAI. OpenAI eligió las pruebas y aquí mostramos cuatro de las nueve.
+- Los datos vienen del anuncio de OpenAI. OpenAI eligió las pruebas y aquí mostramos cuatro de las nueve.
 - El precio es el promedio por tarea en cada prueba. Tu tarea puede costar más o menos.
-- El precio por uso y el de una suscripción se calculan por separado.
-- El AA Intelligence Index expresa el resultado en puntos. El puntaje no representa un porcentaje de aciertos.
+- El precio por uso y el de la suscripción se calculan por separado.
+- El AA Intelligence Index expresa el puntaje en puntos, no en porcentaje de aciertos.
 
 ---
 
 ## Instalación técnica
 
-Necesitas un navegador. Para ejecutar el comparador localmente, también necesitas `git` y Python 3. No hace falta una clave de API.
+Necesitas un navegador. Para ejecutarlo en tu equipo, también necesitas `git` y Python 3. No hace falta una clave de API.
 
 ```sh
 git clone https://github.com/inematds/gpt-astra6.3-geral.git
@@ -57,24 +59,24 @@ Abre http://127.0.0.1:8091/kit/
 
 | Archivo | Qué es |
 |---|---|
-| `kit/index.html` | el comparador, con la prueba, la cantidad de tareas, el puntaje y el costo |
-| `kit/comparativo.csv` | los 16 resultados, con la prueba, el modelo, el puntaje y el costo en US$ por tarea |
-| `guia/` | esta explicación en tres idiomas |
+| `kit/index.html` | El comparador muestra la prueba, la cantidad de tareas, el puntaje y el costo. |
+| `kit/comparativo.csv` | Contiene los 16 resultados con la prueba, el modelo, el puntaje y el costo en US$ por tarea. |
+| `guia/` | Esta explicación en tres idiomas. |
 
-Para probarlo, elige «Programación en la computadora (Terminal-Bench 4.1)» e ingresa 10 tareas. También puedes verificar el resultado con la hoja de cálculo:
+Para probarlo, elige «Programação no computador (Terminal-Bench 4.1)» con 10 tareas. También puedes verificar el cálculo con la hoja de cálculo:
 
 ```sh
 python3 -c "import csv; [print(r['modelo'], r['nota'], round(float(r['USD_por_tarefa'])*10, 2)) for r in csv.DictReader(open('kit/comparativo.csv')) if 'Terminal' in r['teste']]"
 ```
 
-Resultado esperado: Astra 67.3 e 44.0; Opus 65.8 e 143.0; Fable 65.8 e 499.8; Gemini 61.2 e 58.2.
+Resultado esperado: Astra 67.3 y 44.0; Opus 65.8 y 143.0; Fable 65.8 y 499.8; Gemini 61.2 y 58.2.
 
 ## El proceso, de principio a fin
 
 1. 🧠 Elegir las pruebas y copiar el puntaje y el precio del anuncio · `kit/comparativo.csv`
 2. ⚙️ Multiplicar el precio por la cantidad de tareas e indicar el puntaje más alto y el costo más bajo · `kit/index.html`
 3. ⚙️ Verificar el cálculo · comando de prueba de arriba
-4. 🤖 Preparar una comparación para tu caso con tu IA · solicitud de arriba
-5. 🧠 Hacer el mismo trabajo con dos IA y anotar los aciertos y los minutos que dedicas a corregir los resultados
+4. 🤖 Hacer la comparación para tu caso con tu IA · pedido de arriba
+5. 🧠 Hacer el mismo trabajo con dos IA y anotar los aciertos y los minutos que llevó corregir los errores
 
-Para construirlo desde cero, consulta el [PLAYBOOK](PLAYBOOK.es.md) · Fuente: [anuncio de OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/)
+Para construirlo desde cero, consulta el [PLAYBOOK](PLAYBOOK.es.md). Fuente de los datos: [anuncio de OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/)
