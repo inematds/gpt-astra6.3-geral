@@ -1,6 +1,16 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GPT-6.3 Astra · ¿Cuánto cuesta acertar? | INEMA</title><meta name="description" content="Compara el precio y la puntuación de cuatro modelos en la misma evaluación. Cambiar la tarea puede cambiar qué modelo queda primero. Aumentar el volumen multiplica el costo de todos."><meta property="og:image" content="https://inematds.github.io/gpt-astra6.3-geral/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/gpt-astra6.3-geral/guia/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/gpt-astra6.3-geral/guia/en/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/gpt-astra6.3-geral/guia/es/">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Cuánto cuesta acertar? — Compara la puntuación y el precio de cuatro IAs</title>
+<meta name="description" content="Antes de cambiar de IA, compara la puntuación y el precio en la misma prueba. Mira GPT-6.3 Astra, Opus 5.5, Fable 5.2 y Gemini 4 Neon lado a lado y ajusta el cálculo. Gratis en inema.club.">
+<meta property="og:title" content="La IA más cara no fue la que más acertó">
+<meta property="og:description" content="Cuatro IAs, cuatro pruebas. Compara la puntuación y el precio. Gratis en inema.club.">
+<meta property="og:image" content="https://inematds.github.io/gpt-astra6.3-geral/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/gpt-astra6.3-geral/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/gpt-astra6.3-geral/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/gpt-astra6.3-geral/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -261,45 +271,431 @@
     .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
   }
 
-#verificar{scroll-margin-top:85px}
-#verificar .verificador-campo{display:flex;flex-wrap:wrap;align-items:stretch;gap:12px;margin:8px 0 12px}
-#verificar label{font-weight:600}
-#verificar input{flex:1 1 240px;min-width:0;width:100%;box-sizing:border-box;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--txt);font:inherit}
-#verificar input:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
-#verificar .btn{cursor:pointer}
-#resultado-verificador{margin-top:16px;overflow-wrap:anywhere}
-#resultado-verificador:empty,#resultado-verificador strong:empty,#resultado-verificador p:empty{display:none}
-#resultado-verificador p{white-space:pre-wrap;margin:6px 0 0}
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
 
-body{overflow-wrap:anywhere} .boxgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(254px,100%),1fr));gap:18px;margin:20px 0}.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0} .tile p,.tile h3{margin:10px 0}.full{width:100%;display:block;border-radius:16px;margin:20px 0}.exp{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;margin:25px 0}.exp svg{width:100%;background:#16161e;border-radius:18px}.chart{font:800 24px Sora,system-ui;fill:white}.tab{width:100%;table-layout:fixed;border-collapse:collapse;margin:26px 0}.tab :is(th,td){padding:12px 6px;border-bottom:1px solid var(--line);text-align:left;white-space:normal}.topo button{color:var(--txt);font:inherit;background:none;border:0;cursor:pointer}.topo .wrap{flex-wrap:wrap}.hero .marcao .nm{font-size:clamp(24px,3vw,42px)}.serie{display:flex;gap:16px;flex-wrap:wrap}#pedidoTxt{white-space:pre-wrap;max-width:100%}@media(max-width:760px){.exp{grid-template-columns:1fr}.topo .wrap{gap:8px}.topo button{font-size:13px}.tab{font-size:14px}.hero .manchete .l{white-space:normal}} </style></head><body>
-<div class="topo"><div class="wrap"><span class="marca"><a class="logo" href="#top">Astra / 00</a> | <a class="inema" href="https://inema.club">INEMA.CLUB</a> - <a class="pro" href="https://inema.pro">PRO</a></span><nav class="menu"><a href="#passos">Cómo funciona</a><a href="#comecar">En la práctica</a></nav><span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="../es/">ES</a></span><button id="tema">Tema claro</button></div></div>
-<header class="hero" id="top"><div class="wrap"><div class="h-top"><h1><span class="marcao"><span class="nm">GPT-6.3 Astra</span> <span class="esp">Comparación</span></span>
-<span class="manchete"><span class="l">Cambias de modelo.</span> <span class="l">El costo cambia.</span> <span class="l"><em>¿Y los aciertos?</em></span></span></h1><p class="lead">Compara el precio y la puntuación de cuatro modelos en la misma evaluación. Cambiar la tarea puede cambiar qué modelo queda primero. Aumentar el volumen multiplica el costo de todos.</p></div>
-<figure class="f2"><img src="../assets/banner-es.jpg" alt="GPT-6.3 Astra · Comparación" width="1400" height="788"></figure>
-<div class="h-bot"><div class="cta"><a class="btn" href="../../kit/">Abrir el kit en portugués ↗</a><a class="btn ghost" href="#comecar">Copiar la solicitud y empezar</a></div><ul class="fatos" id="pontos"><li>✓ Herramienta en portugués</li><li>✓ Sin registro</li><li>✓ Ejemplo verificable</li></ul></div>
-<figure class="f1"><img src="../assets/hero.jpg" alt="¿Cuánto cuesta acertar?"></figure></div></header><main><section id="resumo"><div class="wrap"><div class="kicker">En una frase</div><h2>¿Cuánto cuesta acertar?</h2><p>En Terminal-Bench 4.1, Astra obtuvo un 67,3% y Fable un 65,8%. Para diez tareas, los valores de la evaluación equivalen a US$ 44 y US$ 499,80. Mira qué cambia al elegir otra prueba.</p></div></section>
+  .veredito.on{opacity:1}
+  .torres{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;height:230px;margin-top:8px}
+  .torres>div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-height:0}
+  .torres i{display:block;width:100%;flex:0 1 auto;height:0;background:var(--ok);border-radius:6px 6px 0 0;transition:height .6s}
+  .torres i.on{height:calc(var(--h)*.78)}
+  .torres .caro i{background:var(--bad)}
+  .torres .tv{font:800 1rem Sora,sans-serif;margin-bottom:5px}
+  .torres small{border-top:2px solid var(--dash);width:100%;text-align:center;padding-top:6px;font:600 .82rem Sora,sans-serif}
+  .filas2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .filas2 ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .filas2 li{display:flex;justify-content:space-between;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font:600 .88rem Inter,sans-serif}
+  .filas2 li.ge{border-color:var(--ok);color:var(--ok)}
+  .regua{position:relative;height:58px;margin:18px 4px 12px;border-bottom:3px solid var(--dash)}
+  .regua span{position:absolute;bottom:-10px;transform:translateX(-50%);font:700 .8rem Sora,sans-serif;text-align:center;padding-bottom:22px}
+  .regua b{position:absolute;bottom:0;left:50%;margin-left:-8px;width:16px;height:16px;border-radius:50%;background:var(--mut)}
+  .regua .r-as{color:var(--ok)}.regua .r-as b{background:var(--ok)}
+  .regua .r-fa{color:var(--bad);padding-bottom:42px}.regua .r-fa b{background:var(--bad)}
+  .troca{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+  .troca p{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;font:600 .88rem Sora,sans-serif}
+  .troca strong{display:block;font:800 1.5rem/1.3 Sora,sans-serif}.troca em{font-style:normal;color:var(--amb-t)}
+  .mapa{display:block;width:100%;height:auto}
+  .mapa text{font:700 14px Sora,sans-serif;fill:var(--txt)}.mapa .ex{font:600 12px Inter,sans-serif;fill:var(--mut)}
+  .mapa .eixo{fill:none;stroke:var(--dash);stroke-width:2}.mapa circle{fill:var(--mut)}
+  .mapa .m-as circle{fill:var(--ok)}.mapa .m-fa circle{fill:var(--bad)}
+  .tabela td{white-space:nowrap}.leg{margin-top:12px}.numero b{font-size:1.65rem}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">⚖️ ¿Cuánto cuesta acertar?</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones"><a href="#jeitos">Las 4 pruebas</a><a href="#importantes">Temas clave</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="nm">¿Cuánto cuesta acertar?</span> <span class="esp">Cuatro IA en la misma prueba</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">Una cobró 11 veces más.</span> <span class="l">Y acertó menos.</span> <span class="l"><em>Compara antes de pagar.</em></span></span>
+    </h1>
+    <p class="lead">Eso pasó en una prueba de programación que publicó OpenAI. En otra prueba, el resultado cambia. Aquí puedes comparar el puntaje y el precio de cuatro IA en cuatro pruebas. Ajusta la cantidad de tareas y descubre cuál te conviene para tu trabajo.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-es.jpg" alt="¿Cuánto cuesta acertar? La IA más cara no fue la que más acertó" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Copiar la solicitud y empezar</a>
+      <a class="btn ghost" href="../../kit/">Abrir el comparador</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Material gratis, sin registrarte ni programar.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>El comparador se abre en el navegador. Para probar con tus propias tareas, usa las IA por las que ya pagas.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>En Terminal-Bench, una prueba de programación: US$ 4,40 por tarea con Astra y US$ 49,98 con Fable.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Balanza de precisión con un procesador de un lado y un reloj del otro" width="1100" height="733"></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">En una frase</p>
+  <p class="frase"><strong>Tú quieres saber qué IA vale lo que cuesta para el tipo de trabajo que haces.</strong> Este material gratuito compara GPT-6.3 Astra, Claude Opus 5.5, Claude Fable 5.2 y Gemini 4 Neon, e incluye tres cosas:</p>
+  <ul class="tres-j">
+    <li><b>el comparador</b>: eliges la prueba y la cantidad de tareas, y ves el costo al instante;</li>
+    <li><b>la hoja de cálculo con los 16 resultados</b>: puntaje y precio de cada IA en cada prueba;</li>
+    <li><b>una instrucción lista para usar</b>: tu IA te ayuda a repetir la comparación con tus propias tareas.</li>
+  </ul>
+  <p class="mut">Los datos vienen de OpenAI, la empresa que desarrolla Astra. INEMA organizó los datos y verificó los cálculos sin repetir las pruebas.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+  <p class="kicker">Para quién</p>
+  <h2>Es para ti si…</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="../assets/quem-contrata.jpg" alt="Dueña de un pequeño negocio con el celular en la mano, frente a su cuaderno de cuentas" loading="lazy" width="760" height="507">
+      <h3>Tú pagas por IA y no sabes si elegiste bien</h3>
+      <p>Cada novedad promete ser la mejor. Antes de cambiar, quieres saber cuánto pagarías.</p>
+      <p class="usa">Usa: <b>el comparador</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-programa.jpg" alt="Programador concentrado frente a su computadora portátil" loading="lazy" width="760" height="507">
+      <h3>Tú usas IA para programar</h3>
+      <p>La misma tarea puede costar 4 o 50 dólares. Quieres saber qué obtienes a cambio.</p>
+      <p class="usa">Usa: <b>la hoja de cálculo con los 16 resultados</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-apresenta.jpg" alt="Profesor junto a columnas de colores de distintas alturas" loading="lazy" width="760" height="507">
+      <h3>Tú necesitas explicarle a alguien por qué elegiste esa IA</h3>
+      <p>Puede ser tu jefe, un socio, un cliente o tu clase. Decir "Dicen que es la mejor" no convence. Mostrar la calificación junto al precio sí.</p>
+      <p class="usa">Usa: <b>la solicitud lista para usar</b></p></article>
+  </div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+  <figure class="largo topo-sec"><img src="../assets/banner-grade-es.jpg" alt="Elige la prueba, revisa la puntuación y el precio, cambia la cantidad de tareas, compara las cuatro opciones y pruébalas con tu trabajo" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">Cómo funciona</p>
+  <h2>De la prueba a la decisión en 3 pasos</h2>
+  <p class="sub">Primero el tipo de trabajo, luego la puntuación y, por último, el precio.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Elige la prueba que más se parece a tu trabajo</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Decide si tu trabajo tiene más de programación, de tareas de oficina o un poco de todo.</p></div>
+      <p class="porque"><span>Por qué</span>Una IA puede destacar en una prueba y quedar atrás en otra. La opción más barata también cambia según la prueba.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>Compara la puntuación y el precio</h3></header>
+      <div class="quem"><span class="tag prog">El programa</span><p>Multiplica el precio por tarea por la cantidad que ingresaste. Destaca por separado la puntuación más alta y el costo más bajo.</p></div>
+      <p class="porque"><span>Por qué</span>Si combinas los dos números para elegir una sola "ganadora", pierdes de vista cuánto pagas.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>Haz la prueba con tu propio trabajo</h3></header>
+      <div class="quem"><span class="tag ia">La IA</span><p>Recibe una tarea real de tu trabajo y responde. Pídeles lo mismo a dos IA.</p></div>
+      <div class="quem"><span class="tag">Tú</span><p>Anota qué salió bien y cuántos minutos te tomó corregir la respuesta.</p></div>
+      <p class="porque"><span>Por qué</span>La prueba te ayuda a elegir qué IA probar. Decide según cómo te vaya con tus propias tareas.</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+  <p class="kicker">Las 4 pruebas</p>
+  <h2>Las mismas cuatro IA en cuatro pruebas</h2>
+  <p class="sub">Una prueba de IA usa una lista fija de tareas que se evalúan. La nota indica qué tan bien las hizo. El precio indica cuánto costó cada tarea en dólares.</p>
+  <div class="jeitos-l">
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="6">
+        <div class="ctl"><span>Precio por tarea en US$</span><button type="button" data-btn>Pausar</button></div>
+        <div class="torres">
+          <div><span class="tv" data-at="1">4,40</span><i data-at="1" style="--h:9%"></i><small>Astra</small></div>
+          <div><span class="tv" data-at="2">5,82</span><i data-at="2" style="--h:12%"></i><small>Gemini</small></div>
+          <div><span class="tv" data-at="3">14,30</span><i data-at="3" style="--h:29%"></i><small>Opus</small></div>
+          <div class="caro"><span class="tv" data-at="4">49,98</span><i data-at="4" style="--h:100%"></i><small>Fable</small></div>
+        </div>
+        <p class="veredito k" data-at="5">Nota de Astra: 67,3%. Nota de Fable: 65,8%.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Prueba 1</p>
+        <h3>Terminal-Bench 4.1</h3>
+        <p class="bom">En esta prueba de programación, la IA trabaja con archivos y ejecuta comandos en la computadora.</p>
+        <p>Aquí la IA más cara tuvo menos aciertos que Astra. Fable costó 11 veces lo que costó Astra y quedó 1,5 puntos por debajo. Con diez tareas, la cuenta pasa de US$ 44 a US$ 499,80.</p>
+        <p class="analogia"><b>Como en el día a día:</b> dos mecánicos arreglan el mismo auto. Uno cobra once veces más y los resultados son casi iguales.</p>
+        <ul class="chips"><li>mejor nota: Astra</li><li>menor precio: Astra</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="7">
+        <div class="ctl"><span>Dos formas de ordenar la lista</span><button type="button" data-btn>Pausar</button></div>
+        <div class="filas2">
+          <div><p class="lbl">Por nota</p><ol>
+            <li data-at="1" class="as">Astra <b>71,7%</b></li><li data-at="1">Fable <b>70,4%</b></li><li data-at="1" class="ge">Gemini <b>69,8%</b></li><li data-at="1">Opus <b>68,6%</b></li></ol></div>
+          <div><p class="lbl">Por precio (US$)</p><ol>
+            <li data-at="3" class="ge">Gemini <b>7,36</b></li><li data-at="3" class="as">Astra <b>15,94</b></li><li data-at="3">Fable <b>17,93</b></li><li data-at="3">Opus <b>24,93</b></li></ol></div>
+        </div>
+        <p class="veredito a" data-at="5">Gemini pasa del 3º al 1º lugar.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Prueba 2</p>
+        <h3>Vals Index v2.3</h3>
+        <p class="bom">Tareas profesionales, como las de oficina.</p>
+        <p>Astra tiene la mejor nota. Gemini cuesta menos de la mitad y queda a solo 1,9 puntos. Si haces muchas tareas sencillas, quizá te convenga elegir el más barato. Si no puedes permitirte errores, quizá prefieras pagar la diferencia.</p>
+        <p class="analogia"><b>Como en el día a día:</b> en una tienda en línea, el orden cambia cuando pasas de «más vendidos» a «menor precio». Los productos son los mismos.</p>
+        <ul class="chips"><li>mejor nota: Astra</li><li>menor precio: Gemini</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="7">
+        <div class="ctl"><span>¿Cuánto valen 0,4 puntos?</span><button type="button" data-btn>Pausar</button></div>
+        <p class="lbl">La nota en una escala del 44% al 49%</p>
+        <div class="regua"><span data-at="1" style="left:8%" class="r-ge"><b></b>44,4</span><span data-at="1" style="left:58%" class="r-op"><b></b>46,9</span><span data-at="2" style="left:80%" class="r-as"><b></b>48,4</span><span data-at="3" style="left:92%" class="r-fa"><b></b>48,8</span></div>
+        <div class="troca"><p data-at="4">Astra<strong>48,4%</strong><em>US$ 7,78</em></p><p data-at="5">Fable<strong>48,8%</strong><em>US$ 43,37</em></p></div>
+        <p class="veredito a" data-at="6">US$ 35,59 más por tarea para ganar 0,4 puntos.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Prueba 3</p>
+        <h3>FrontierCode-AA 2.0</h3>
+        <p class="bom">Otra prueba de programación en la que todos sacaron notas más bajas.</p>
+        <p>En esta prueba, Fable gana por 0,4 puntos. Cada tarea cuesta más de cinco veces lo que cuesta con Astra. Cada prueba de programación tiene un ganador distinto. Por eso conviene mirar ambas para elegir.</p>
+        <p class="analogia"><b>Como en el día a día:</b> pagas cinco veces el precio del pasaje para llegar dos minutos antes. A veces vale la pena. La mayoría de los días, no.</p>
+        <ul class="chips"><li>mejor nota: Fable</li><li>menor precio: Astra</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="6">
+        <div class="ctl"><span>Nota y precio en el mismo gráfico</span><button type="button" data-btn>Pausar</button></div>
+        <svg class="mapa" viewBox="0 0 360 236" role="img" aria-label="Astra: 64 puntos, US$ 6,13. Gemini: 61,5 puntos, US$ 6,44. Opus: 59,1 puntos, US$ 10,04. Fable: 64,8 puntos, US$ 26,54.">
+          <path class="eixo" d="M34 14V196H350"/><text x="34" y="226" class="ex">más barata</text><text x="350" y="226" text-anchor="end" class="ex">más cara</text><text x="42" y="22" class="ex">mejor nota</text>
+          <g data-at="1" class="m-as"><circle cx="78" cy="62" r="9"/><text x="93" y="60">Astra 64,0</text></g>
+          <g data-at="2"><circle cx="82" cy="122" r="9"/><text x="97" y="128">Gemini 61,5</text></g>
+          <g data-at="3"><circle cx="124" cy="178" r="9"/><text x="139" y="184">Opus 59,1</text></g>
+          <g data-at="4" class="m-fa"><circle cx="316" cy="43" r="9"/><text x="301" y="49" text-anchor="end">Fable 64,8</text></g>
+        </svg>
+        <p class="veredito k" data-at="5">Arriba y a la izquierda están las mejores notas a menor precio.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Prueba 4</p>
+        <h3>AA Intelligence Index v5.0.2</h3>
+        <p class="bom">Mide qué tan bien se desenvuelve la IA en distintos tipos de tareas.</p>
+        <p>Esta prueba da la nota en puntos. Interpretar 64 puntos como «64% de aciertos» es un error. Fable saca 0,8 puntos más que Astra. Cada tarea cuesta US$ 26,54 con Fable y US$ 6,13 con Astra.</p>
+        <p class="analogia"><b>Como en el día a día:</b> el promedio escolar reúne las notas de varias materias. Te da una idea de cómo le va al estudiante. Para saber cómo le va en matemáticas, tienes que mirar la nota de esa materia.</p>
+        <ul class="chips"><li>mejor nota: Fable</li><li>menor precio: Astra</li><li>en puntos, no en %</li></ul>
+      </div>
+    </article>
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th>Nota y precio por tarea</th><th>GPT-6.3 Astra</th><th>Claude Opus 5.5</th><th>Claude Fable 5.2</th><th>Gemini 4 Neon</th></tr></thead>
+    <tbody>
+      <tr><th>Terminal-Bench 4.1</th><td><b>67,3%</b><br><b>US$ 4,40</b></td><td>65,8%<br>US$ 14,30</td><td>65,8%<br>US$ 49,98</td><td>61,2%<br>US$ 5,82</td></tr>
+      <tr><th>Vals Index v2.3</th><td><b>71,7%</b><br>US$ 15,94</td><td>68,6%<br>US$ 24,93</td><td>70,4%<br>US$ 17,93</td><td>69,8%<br><b>US$ 7,36</b></td></tr>
+      <tr><th>FrontierCode-AA 2.0</th><td>48,4%<br><b>US$ 7,78</b></td><td>46,9%<br>US$ 13,46</td><td><b>48,8%</b><br>US$ 43,37</td><td>44,4%<br>US$ 8,65</td></tr>
+      <tr><th>AA Intelligence Index</th><td>64,0 puntos<br><b>US$ 6,13</b></td><td>59,1 puntos<br>US$ 10,04</td><td><b>64,8 puntos</b><br>US$ 26,54</td><td>61,5 puntos<br>US$ 6,44</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="mut leg">La mejor nota y el menor precio de cada prueba aparecen en negrita. Los datos vienen del <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">anuncio de OpenAI</a>.</p>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Preguntas importantes</p>
+  <h2>Dos preguntas antes de cambiar de IA</h2>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>1</span>Entonces, ¿Astra es la mejor opción?</h3>
+  <p class="sub">Depende de la prueba. Tiene la mejor puntuación en dos de las cuatro y el precio más bajo en tres.</p>
+  <div class="duas">
+    <figure class="q-img"><img src="../assets/questao-prova.jpg" alt="Los mismos corredores en dos pistas distintas" loading="lazy" width="1000" height="667"></figure>
+    <div class="bloco">
+      <h3>Qué tener en cuenta al decidir</h3>
+      <ul class="lista sim">
+        <li><div><strong>La empresa que publicó la tabla es la que fabrica Astra.</strong><span>Las cifras son útiles, pero las eligió una de las partes interesadas.</span></div></li>
+        <li><div><strong>Una pequeña diferencia puede desaparecer en tu caso.</strong><span>Un punto más en la prueba no garantiza un acierto más en tu trabajo.</span></div></li>
+        <li><div><strong>Tu tiempo también cuesta.</strong><span>Una respuesta barata sale cara si tardas una hora en corregirla.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Como en el día a día:</b> quien gana en una pista sin obstáculos puede perder en una carrera con obstáculos. Fíjate en la pista en la que corres.</p>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>2</span>¿Puedo usar ese precio para calcular cuánto me costará la suscripción?</h3>
+  <p class="sub">No. La tabla muestra el precio por uso. Con la suscripción pagas una tarifa fija y tienes un límite de uso.</p>
+  <div class="duas">
+    <figure class="q-img"><img src="../assets/questao-assinatura.jpg" alt="Un medidor de combustible junto a una pila de monedas" loading="lazy" width="1000" height="667"></figure>
+    <div class="bloco">
+      <h3>Cómo comparar suscripciones</h3>
+      <ul class="lista sim">
+        <li><div><strong>Cuenta cuántos trabajos aprobaste en el mes.</strong><span>Divide lo que pagas al mes entre el número de trabajos que salieron bien.</span></div></li>
+        <li><div><strong>Fíjate en cuándo llegas al límite.</strong><span>Si la IA deja de responder a mitad de semana, tenlo en cuenta.</span></div></li>
+        <li><div><strong>Haz la misma tarea con las dos suscripciones.</strong><span>Usa el mismo pedido, el mismo material y el mismo criterio para decidir si el resultado quedó bien.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Como en el día a día:</b> la tarifa del taxi por kilómetro no te dice si te conviene el pase mensual de autobús. Son cuentas distintas.</p>
+  </div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Antes de instalar</p>
+  <h2>Qué necesitas y qué no promete el kit</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>Necesitas</h3>
+      <ul class="lista sim">
+        <li><div><strong>Para comparar: un navegador.</strong><span>Funciona en tu celular, sin cuenta ni clave de un servicio de pago.</span></div></li>
+        <li><div><strong>Para hacer la prueba con tu propio trabajo: dos IA.</strong><span>Puedes usar las que ya tienes con tu suscripción.</span></div></li>
+        <li><div><strong>Una tarea que sepas corregir.</strong><span>Para poner una nota, debes saber cuál es la respuesta correcta.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>Lo que el kit no promete</h3>
+      <ul class="lista">
+        <li><div><strong>Ejecutar las cuatro IA en la página.</strong><span>El comparador usa los datos publicados. No se conecta a ninguna de ellas.</span></div></li>
+        <li><div><strong>Predecir cuánto te van a cobrar.</strong><span>El cálculo toma el costo promedio de la prueba y lo multiplica. Tu tarea puede requerir más o menos trabajo.</span></div></li>
+        <li><div><strong>Seguir vigente para siempre.</strong><span>Los precios y los modelos cambian. Los datos son del 12/12/2026.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">En la práctica</p>
+  <h2>Compara con tu trabajo</h2>
+  <ol class="tres">
+    <li><p><a href="../../kit/">Abre el comparador</a>, elige la prueba que más se parezca a lo que haces y escribe cuántas tareas haces al mes.</p></li>
+    <li><p>Descarga la <a href="../../kit/comparativo.csv">hoja de cálculo con los 16 resultados</a>. Abre la IA que ya usas, como ChatGPT o Claude. Adjunta la hoja de cálculo y pega el texto de abajo.</p></li>
+    <li><p>Haz el mismo trabajo con dos IA. Anota qué salió bien y cuántos minutos pasaste corrigiendo. <strong>Cambia de IA solo si ves una diferencia en tu prueba.</strong></p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>El texto es para la IA. Solo tienes que copiarlo.</p>
+      <button class="btn" id="copiar" type="button"><span id="copiarTxt">Copiar el texto</span></button>
+    </div>
+<pre id="pedidoTxt">Adjunto la hoja de cálculo comparativo.csv. Contiene el puntaje y el precio por tarea de cuatro IA en cuatro pruebas. OpenAI publicó estas cifras en diciembre de 2026.
+
+Si no adjunté la hoja de cálculo, detente y pídemela. Está en https://github.com/inematds/gpt-astra6.3-geral, en la carpeta kit.
+
+1. Pregúntame qué tipo de trabajo hago y cuántas tareas hago al mes. Espera mi respuesta.
+2. Elige la prueba que más se parezca a mi trabajo y explica por qué. Si ninguna se parece, dímelo.
+3. Muestra en una tabla el puntaje de cada IA y el costo estimado para mi número de tareas. Indica por separado cuál obtuvo el puntaje más alto y cuál tiene el costo más bajo. No elijas una sola ganadora.
+4. No mezcles resultados en puntos con resultados en porcentajes. No conviertas el costo estimado en el precio de una suscripción.
+5. Prepara una prueba corta para comparar dos IA con una tarea mía. Dame la misma instrucción para las dos, explica qué cuenta como correcto y dime dónde anotar los minutos que tardo en corregir.
+6. Al final, di en una frase qué no demuestra esta comparación.
+Usa un lenguaje sencillo.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3">
+    <div class="bloco"><h3>¿Solo quieres entenderlo sin instalar nada?</h3><p class="mut"><a href="../../kit/">Abre el comparador en el navegador</a> (en portugués). Ya viene con diez tareas ingresadas.</p></div>
+    <div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador. El comparador y la hoja de cálculo están en el repositorio <a href="https://github.com/inematds/gpt-astra6.3-geral" target="_blank" rel="noopener">github.com/inematds/gpt-astra6.3-geral</a>.</p></div>
+    <div class="bloco"><h3>¿Es técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/inematds/gpt-astra6.3-geral/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/inematds/gpt-astra6.3-geral/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">guía paso a paso</a>.</p></div>
+  </div>
+</div></div></section>
+
 <!-- VIDEO: explicavideo gpt-astra6.3-geral -->
-<section id="quem"><div class="wrap"><div class="kicker">A quién va dirigido</div><div class="boxgrid"><article class="tile"><h3>Quienes contratan IA</h3><p>Calcula el presupuesto para diez tareas.</p></article><article class="tile"><h3>Quienes enseñan IA</h3><p>Compara puntos de índice y porcentajes sin mezclar escalas.</p></article><article class="tile"><h3>Quienes automatizan</h3><p>Usa el CSV para repetir el cálculo con otro volumen.</p></article></div></div></section>
-<section id="passos"><div class="wrap"><div class="kicker">Cómo funciona</div><img class="full" src="../assets/banner-grade-es.jpg" alt="Comparación" loading="lazy"><div class="boxgrid"><article class="tile"><h3>01 · Haz una predicción</h3><p>Compara tareas de programación con tareas profesionales. Un resultado en una escala de puntos no es una tasa de éxito.</p></article><article class="tile"><h3>02 · Mira el resultado en el kit</h3><p>Elige Terminal-Bench e introduce 10. El total más bajo es US$ 44. En Vals, Gemini tiene el menor costo.</p></article><article class="tile"><h3>03 · Comprueba el límite</h3><p>El precio por tarea en la prueba, los límites del plan y el tiempo de revisión humana miden cosas diferentes.</p></article></div></div></section>
-<section id="cenarios"><div class="wrap"><p>Terminal-Bench evalúa la programación en la terminal. Vals mide el rendimiento en tareas profesionales. Con diez tareas, Gemini pasa a ser más barato que Astra.</p><div class="kicker">Dos escenarios</div><article class="exp"><svg viewBox="0 0 400 180" role="img" aria-label="Terminal-Bench / Vals"><text class="chart" x="20" y="42" style="font-size:18px">Terminal-Bench · Astra $44</text><rect class="bar" x="20" y="62" data-max="176" height="13" fill="#facc15"/><text class="chart" x="20" y="117" style="font-size:18px">Vals · Gemini $73.60</text><rect class="bar" x="20" y="134" data-max="294.4" height="13" fill="#51c9c2"/></svg><div><h3>Elige la tarea</h3><p>Compara tareas de programación con tareas profesionales. Un resultado en una escala de puntos no es una tasa de éxito.</p></div></article><article class="exp"><svg viewBox="0 0 400 160" role="img" aria-label="US$ 440"><text class="chart" x="30" y="60">100 × 4.40 → US$ 440</text><rect class="dot" x="32" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="65" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="98" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="131" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="164" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="197" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="230" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="263" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="296" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="329" y="102" width="29" height="23" rx="3" fill="#51c9c2"/></svg><div><h3>Cambia el volumen</h3><p>En Terminal-Bench, diez tareas con Astra cuestan US$ 44. Cien cuestan US$ 440. La puntuación es del 67,3%.</p></div></article><button class="btn ghost" id="pause">Pausar</button><table class="tab"><thead><tr><th>Escenario</th><th>Resultado</th><th>Interpretación</th></tr></thead><tbody><tr><td>10 tareas</td><td>US$ 44</td><td>Astra</td></tr><tr><td>100 tareas</td><td>US$ 440</td><td>Astra</td></tr></tbody></table></div></section>
-<section id="mudanca"><div class="wrap"><p>Precio por millón de tokens, o unidades de texto, según la tabla de precios de lanzamiento. Cambia la opción en el comparador para consultar el precio de ambas versiones.</p><div class="kicker">¿Qué cambió entre 6.2 y 6.3?</div><p>En 855 solicitudes de sitios web evaluadas por OpenAI, los revisores prefirieron el resultado de GPT-6.3 Astra al de GPT-6.2 en casi cuatro de cada cinco comparaciones. Esto mide la preferencia visual. El precio de lista por millón de tokens se mantuvo en 8 dólares estadounidenses para la entrada y 40 dólares estadounidenses para la salida. La misma evaluación de seguridad documentó casos en los que la nueva versión siguió actuando más allá de lo que indicaban las instrucciones recibidas. Define un criterio de detención.</p><details><summary>¿Cambió el precio por token?</summary><p>En el anuncio de lanzamiento, OpenAI mantuvo las tarifas de GPT-6.2 y amplió el uso en los planes Plus, Pro y Business. El coste por tarea también depende del volumen procesado y del esfuerzo requerido.</p></details></div></section><section id="importantes"><div class="wrap"><div class="kicker">Preguntas importantes</div><h2>¿Puedo convertir esos dólares en horas de mi suscripción?</h2><p>El precio por tarea en la prueba, los límites del plan y el tiempo de revisión humana miden cosas diferentes.</p><p>OpenAI también anuncia comprensión de audio y movimiento y un modo persistente en Codex. La posibilidad de usar contenido multimedia como entrada depende del producto. Comprueba la interfaz antes de planificar una prueba.</p></div></section>
-<section id="precisa"><div class="wrap"><div class="kicker">Antes de instalar</div><div class="boxgrid"><article class="tile"><h3>Qué necesitas</h3><p>Un navegador actualizado. El ejemplo funciona localmente y no pide una clave de API.</p></article><article class="tile"><h3>Qué no garantiza el kit</h3><p>Los resultados dependen de la tarea y de los datos de entrada. La demostración no ejecuta el modelo en directo.</p></article></div></div></section>
-<section id="comecar"><div class="wrap"><div class="kicker">En la práctica</div><p>Elige Terminal-Bench e introduce 10. El total más bajo es US$ 44. En Vals, Gemini tiene el menor costo.</p><p><a href="../../kit/comparativo.csv" download>comparativo.csv ↓</a> · Abre el archivo CSV, una tabla de texto con columnas separadas por comas. Adjunta el archivo a la solicitud que envíes a tu asistente.</p><pre id="pedidoTxt">Adjunta kit/comparativo.csv. Usa solo las filas de Terminal-Bench 4.1, con diez tareas por modelo. Calcula la puntuación y el costo total en dólares, identifica los líderes y repite el cálculo para Vals. No conviertas el resultado en una cuota de suscripción.</pre><button class="btn" id="copiar">Copiar</button><div class="boxgrid"><article class="tile"><h3>¿Solo quieres entenderlo?</h3><p><a href="../../kit/">Abrir el kit en portugués</a></p></article><article class="tile"><h3>¿Dónde descargarlo?</h3><p><a href="https://github.com/inematds/gpt-astra6.3-geral">Código y archivos ↗</a></p></article><article class="tile"><h3>¿Es técnico?</h3><p><a href="../../PLAYBOOK.es.md">Construir desde cero</a></p></article></div></div></section>
-<section id="prova"><div class="wrap"><div class="kicker">Resultado · 12/12/2026</div><h2>10 tareas · US$ 44 · Astra</h2><p>100 tareas · US$ 440 · Astra</p><a href="../../kit/">Comprueba el resultado esperado ↗</a></div></section><section id="perguntas"><div class="wrap"><div class="kicker">Preguntas</div><details><summary>¿Cómo reproducirlo?</summary><p>Elige Terminal-Bench e introduce 10. El total más bajo es US$ 44. En Vals, Gemini tiene el menor costo.</p></details><details><summary>Fuente de los datos</summary><p>En Terminal-Bench 4.1, Astra obtuvo un 67,3% y Fable un 65,8%. Para diez tareas, los valores de la evaluación equivalen a US$ 44 y US$ 499,80. Mira qué cambia al elegir otra prueba.</p><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI · GPT-6.3 Astra</a></details></div></section>
-<section id="serie"><div class="wrap"><div class="kicker">Serie completa</div><div class="boxgrid"><article class="tile"><h3><a href="https://inematds.github.io/gpt-astra6.3-geral/guia/es/">00 · Comparación ↗</a></h3><p>¿Cuánto cuesta acertar?</p><details><summary>Solicitud para el agente</summary><p>Adjunta kit/comparativo.csv. Usa solo las filas de Terminal-Bench 4.1, con diez tareas por modelo. Calcula la puntuación y el costo total en dólares, identifica los líderes y repite el cálculo para Vals. No conviertas el resultado en una cuota de suscripción.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-produtividade/guia/es/">01 · Auditoría ↗</a></h3><p>¿Qué horario es el correcto?</p><details><summary>Solicitud para el agente</summary><p>Lee los tres avisos ficticios. Normaliza los horarios, compara los enlaces con la página oficial y enumera solo los conflictos comprobados. No envíes ni modifiques mensajes.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-criatividade/guia/es/">02 · Simulación ↗</a></h3><p>¿Dónde se atasca la cola?</p><details><summary>Solicitud para el agente</summary><p>Crea una cola de diez rondas con entradas y capacidad editables. Muestra el total de solicitudes atendidas y cuántas quedan en cola. Comprueba que ambas cifras suman todas las entradas.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-persistencia/guia/es/">03 · Persistencia ↗</a></h3><p>¿Cuánto vale esperar?</p><details><summary>Solicitud para el agente</summary><p>Compara dos ejecuciones con el mismo plazo y criterio. Registra el tiempo hasta el primer resultado válido, las correcciones, los datos de consumo disponibles y los errores restantes. No modifiques servicios.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-inema-lab/guia/es/">04 · Experimento INEMA ↗</a></h3><p>¿Qué detectó la IA?</p><details><summary>Solicitud para el agente</summary><p>Clasifica registros anonimizados en categorías definidas de antemano. Devuelve una clase por ID. No leas archivos externos, no ejecutes comandos e indica qué requiere confirmación.</p></details></article></div></div></section></main><footer><div class="wrap"><a href="#top">Volver al inicio</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a> · INEMA.CLUB / 2026</div></footer>
+
+
+
+<section id="prova"><div class="wrap">
+  <p class="kicker">Medido</p>
+  <h2>Lo que muestra la tabla de OpenAI</h2>
+  <div class="numeros">
+    <div class="numero"><b>US$ 44</b><span>por diez tareas con Astra en Terminal-Bench, con un puntaje de 67,3%.</span></div>
+    <div class="numero"><b>US$ 499,80</b><span>por las mismas diez tareas con Fable, con un puntaje de 65,8%.</span></div>
+    <div class="numero"><b>US$ 73,60</b><span>por diez tareas con Gemini en Vals, el costo más bajo de esa prueba.</span></div>
+    <div class="numero"><b>2 de 4</b><span>pruebas en las que Astra logra el puntaje más alto. Fable lidera las otras dos.</span></div>
+  </div>
+  <p class="sub fonte">Datos de OpenAI consultados el 13/12/2026 en el <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">anuncio de GPT-6.3 Astra</a>. INEMA solo multiplicó el precio por diez. El anuncio presenta nueve pruebas. Aquí están las cuatro que evalúan programación, trabajo profesional y capacidad general. <a href="https://github.com/inematds/gpt-astra6.3-geral/blob/main/kit/comparativo.csv" target="_blank" rel="noopener">Hoja de cálculo con los 16 resultados</a>.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Preguntas</p>
+  <h2>Preguntas antes de empezar</h2>
+  <div class="faq">
+    <details><summary>¿Necesito saber programar?</summary><p>No. El comparador se abre en el navegador. Con el texto listo para copiar, tu IA hace el cálculo.</p></details>
+    <details><summary>¿Cuesta algo?</summary><p>El material es gratis. Para probarlo con tu propio trabajo, puedes usar las IA a las que ya estás suscrito.</p></details>
+    <details><summary>¿Qué cambió del GPT-6.2 al 6.3?</summary><p>Según OpenAI, el precio por uso se mantuvo. La empresa también dice que triplicó el límite de uso de Astra en los planes Plus, Pro y Business.</p></details>
+    <details><summary>¿Por qué solo cuatro pruebas?</summary><p>Porque bastan para ver que la mejor opción cambia según la prueba. Las otras cinco están en el anuncio de OpenAI.</p></details>
+    <details><summary>Mi IA no está en la lista. ¿Igual me sirve?</summary><p>Sí. Haz la misma tarea con esa IA y con la que usas hoy. Compara los aciertos, el costo y cuántos minutos te lleva corregir cada resultado.</p></details>
+    <details><summary>¿El costo siempre crece en la misma proporción?</summary><p>En el comparador, sí. Cien tareas cuestan diez veces lo que cuestan diez. En la práctica, las tareas más grandes cuestan más.</p></details>
+  </div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+  <h2>¿Tú sabes cuánto pagas por cada respuesta que te sirvió?</h2>
+  <p>El comparador completo es gratis en <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, directamente en línea.</p>
+  <div class="cta"><a class="btn" href="#comecar">Copiar la solicitud y empezar</a></div>
+  <p class="tresv"><span>De la misma serie:</span> <a href="https://inematds.github.io/astra63-produtividade/guia/es/">Auditoría</a><a href="https://inematds.github.io/astra63-criatividade/guia/es/">Simulación</a><a href="https://inematds.github.io/astra63-persistencia/guia/es/">Persistencia</a><a href="https://inematds.github.io/astra63-inema-lab/guia/es/">Prueba de las 22 fallas</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>¿Cuánto cuesta acertar? · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/gpt-astra6.3-geral" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
 <script>
-const T=document.getElementById('tema'),P=document.getElementById('pause'),C=document.getElementById('copiar')
-function theme(v){document.body.classList.toggle('light',v);T.textContent=v?'Tema oscuro':'Tema claro';try{localStorage.setItem('astra-theme',v?'light':'dark')}catch{}}
-try{theme(localStorage.getItem('astra-theme')==='light')}catch{}
-T.onclick=()=>theme(!document.body.classList.contains('light'))
-C.onclick=async()=>{let t=document.getElementById('pedidoTxt');try{await navigator.clipboard.writeText(t.textContent);C.textContent='Copiado'}catch{getSelection().selectAllChildren(t);C.textContent='Selecciona el texto y cópialo'}}
-let start=performance.now(),active=!matchMedia('(prefers-reduced-motion: reduce)').matches
-function draw(now){const x=active?Math.min(1,(now-start)%5000/2700):1
-document.querySelectorAll('.bar').forEach(n=>n.setAttribute('width',x*n.dataset.max))
-document.querySelectorAll('.hand').forEach(n=>n.setAttribute('transform','rotate('+x*n.dataset.max+' 336 66)'))
-document.querySelectorAll('.moving').forEach(n=>n.setAttribute('cx',35+x*295))
-document.querySelectorAll('svg').forEach(s=>{let ds=s.querySelectorAll('.dot');ds.forEach((n,j)=>n.style.opacity=j<ds.length*x?1:.1)})
-if(active)requestAnimationFrame(draw)}
-P.onclick=()=>{active=!active;P.textContent=active?'Pausar':'Repetir';if(active){start=performance.now();requestAnimationFrame(draw)}}
-if(!active)P.textContent='Repetir';draw(start)
-</script></body></html>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema oscuro", "copiado": "Copiado", "avisoCopiado": "Pedido copiado.", "selecione": "Selecciona el texto y copia", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='gpt-astra6.3-geral-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>

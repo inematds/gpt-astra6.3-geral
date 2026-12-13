@@ -1,6 +1,16 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GPT-6.3 Astra · What does accuracy cost? | INEMA</title><meta name="description" content="Compare the cost and score of four models on the same benchmark. Switching tasks can change which model leads. Increasing the volume multiplies the cost for every model."><meta property="og:image" content="https://inematds.github.io/gpt-astra6.3-geral/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/gpt-astra6.3-geral/guia/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/gpt-astra6.3-geral/guia/en/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/gpt-astra6.3-geral/guia/es/">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What does it cost to get it right? — Compare scores and prices for four AI models</title>
+<meta name="description" content="Before you switch AI models, compare their scores and prices on the same test. See GPT-6.3 Astra, Opus 5.5, Fable 5.2, and Gemini 4 Neon side by side, with a cost calculator you can adjust. Free at inema.club.">
+<meta property="og:title" content="The most expensive AI didn’t get the most answers right">
+<meta property="og:description" content="Four AI models, four tests, with scores and prices side by side. Free at inema.club.">
+<meta property="og:image" content="https://inematds.github.io/gpt-astra6.3-geral/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/gpt-astra6.3-geral/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/gpt-astra6.3-geral/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/gpt-astra6.3-geral/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -261,45 +271,431 @@
     .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
   }
 
-#verificar{scroll-margin-top:85px}
-#verificar .verificador-campo{display:flex;flex-wrap:wrap;align-items:stretch;gap:12px;margin:8px 0 12px}
-#verificar label{font-weight:600}
-#verificar input{flex:1 1 240px;min-width:0;width:100%;box-sizing:border-box;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--txt);font:inherit}
-#verificar input:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
-#verificar .btn{cursor:pointer}
-#resultado-verificador{margin-top:16px;overflow-wrap:anywhere}
-#resultado-verificador:empty,#resultado-verificador strong:empty,#resultado-verificador p:empty{display:none}
-#resultado-verificador p{white-space:pre-wrap;margin:6px 0 0}
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
 
-body{overflow-wrap:anywhere} .boxgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(254px,100%),1fr));gap:18px;margin:20px 0}.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0} .tile p,.tile h3{margin:10px 0}.full{width:100%;display:block;border-radius:16px;margin:20px 0}.exp{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;margin:25px 0}.exp svg{width:100%;background:#16161e;border-radius:18px}.chart{font:800 24px Sora,system-ui;fill:white}.tab{width:100%;table-layout:fixed;border-collapse:collapse;margin:26px 0}.tab :is(th,td){padding:12px 6px;border-bottom:1px solid var(--line);text-align:left;white-space:normal}.topo button{color:var(--txt);font:inherit;background:none;border:0;cursor:pointer}.topo .wrap{flex-wrap:wrap}.hero .marcao .nm{font-size:clamp(24px,3vw,42px)}.serie{display:flex;gap:16px;flex-wrap:wrap}#pedidoTxt{white-space:pre-wrap;max-width:100%}@media(max-width:760px){.exp{grid-template-columns:1fr}.topo .wrap{gap:8px}.topo button{font-size:13px}.tab{font-size:14px}.hero .manchete .l{white-space:normal}} </style></head><body>
-<div class="topo"><div class="wrap"><span class="marca"><a class="logo" href="#top">Astra / 00</a> | <a class="inema" href="https://inema.club">INEMA.CLUB</a> - <a class="pro" href="https://inema.pro">PRO</a></span><nav class="menu"><a href="#passos">How it works</a><a href="#comecar">In practice</a></nav><span class="lang"><a href="../">PT</a><a class="on" href="../en/">EN</a><a href="../es/">ES</a></span><button id="tema">Light theme</button></div></div>
-<header class="hero" id="top"><div class="wrap"><div class="h-top"><h1><span class="marcao"><span class="nm">GPT-6.3 Astra</span> <span class="esp">Comparison</span></span>
-<span class="manchete"><span class="l">You switch models.</span> <span class="l">The cost changes.</span> <span class="l"><em>What about accuracy?</em></span></span></h1><p class="lead">Compare the cost and score of four models on the same benchmark. Switching tasks can change which model leads. Increasing the volume multiplies the cost for every model.</p></div>
-<figure class="f2"><img src="../assets/banner-en.jpg" alt="GPT-6.3 Astra · Comparison" width="1400" height="788"></figure>
-<div class="h-bot"><div class="cta"><a class="btn" href="../../kit/">Open the kit in Portuguese ↗</a><a class="btn ghost" href="#comecar">Copy the prompt and get started</a></div><ul class="fatos" id="pontos"><li>✓ Tool in Portuguese</li><li>✓ No sign-up required</li><li>✓ Verifiable example</li></ul></div>
-<figure class="f1"><img src="../assets/hero.jpg" alt="What does accuracy cost?"></figure></div></header><main><section id="resumo"><div class="wrap"><div class="kicker">In one sentence</div><h2>What does accuracy cost?</h2><p>On Terminal-Bench 4.1, Astra scored 67.3% and Fable scored 65.8%. For ten tasks, the benchmark costs come to US$44 and US$499.80. See what changes when you switch benchmarks.</p></div></section>
+  .veredito.on{opacity:1}
+  .torres{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;height:230px;margin-top:8px}
+  .torres>div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-height:0}
+  .torres i{display:block;width:100%;flex:0 1 auto;height:0;background:var(--ok);border-radius:6px 6px 0 0;transition:height .6s}
+  .torres i.on{height:calc(var(--h)*.78)}
+  .torres .caro i{background:var(--bad)}
+  .torres .tv{font:800 1rem Sora,sans-serif;margin-bottom:5px}
+  .torres small{border-top:2px solid var(--dash);width:100%;text-align:center;padding-top:6px;font:600 .82rem Sora,sans-serif}
+  .filas2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .filas2 ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .filas2 li{display:flex;justify-content:space-between;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font:600 .88rem Inter,sans-serif}
+  .filas2 li.ge{border-color:var(--ok);color:var(--ok)}
+  .regua{position:relative;height:58px;margin:18px 4px 12px;border-bottom:3px solid var(--dash)}
+  .regua span{position:absolute;bottom:-10px;transform:translateX(-50%);font:700 .8rem Sora,sans-serif;text-align:center;padding-bottom:22px}
+  .regua b{position:absolute;bottom:0;left:50%;margin-left:-8px;width:16px;height:16px;border-radius:50%;background:var(--mut)}
+  .regua .r-as{color:var(--ok)}.regua .r-as b{background:var(--ok)}
+  .regua .r-fa{color:var(--bad);padding-bottom:42px}.regua .r-fa b{background:var(--bad)}
+  .troca{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+  .troca p{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;font:600 .88rem Sora,sans-serif}
+  .troca strong{display:block;font:800 1.5rem/1.3 Sora,sans-serif}.troca em{font-style:normal;color:var(--amb-t)}
+  .mapa{display:block;width:100%;height:auto}
+  .mapa text{font:700 14px Sora,sans-serif;fill:var(--txt)}.mapa .ex{font:600 12px Inter,sans-serif;fill:var(--mut)}
+  .mapa .eixo{fill:none;stroke:var(--dash);stroke-width:2}.mapa circle{fill:var(--mut)}
+  .mapa .m-as circle{fill:var(--ok)}.mapa .m-fa circle{fill:var(--bad)}
+  .tabela td{white-space:nowrap}.leg{margin-top:12px}.numero b{font-size:1.65rem}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">⚖️ What does it cost to get it right?</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections"><a href="#jeitos">The 4 tests</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
+  <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="nm">What does it cost to get it right?</span> <span class="esp">Four AI models take the same test</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">One cost 11 times as much.</span> <span class="l">It got fewer answers right.</span> <span class="l"><em>Compare before you pay.</em></span></span>
+    </h1>
+    <p class="lead">That’s what happened in a coding test published by OpenAI. On a different test, the results change. Compare scores and prices for four AI models across four tests. Adjust the number of tasks to see which model gives you the best value for your work.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-en.jpg" alt="What does it cost to get it right? The most expensive AI model scored lower than the top performer" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Copy the prompt and get started</a>
+      <a class="btn ghost" href="../../kit/">Open the comparison tool</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free to use. No sign-up or coding required.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>The comparison tool opens in your browser. To try it with your own work, use the AI models you already subscribe to.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>On the Terminal-Bench coding test, Astra cost US$ 4.40 per task and Fable cost US$ 49.98.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Precision balance with a processor on one side and a clock on the other" width="1100" height="733"></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">In one sentence</p>
+  <p class="frase"><strong>You want to know which AI is worth the price for the work you do.</strong> This free resource compares GPT-6.3 Astra, Claude Opus 5.5, Claude Fable 5.2, and Gemini 4 Neon side by side. It includes three things:</p>
+  <ul class="tres-j">
+    <li><b>the comparison tool</b>: choose a test and the number of tasks to see the cost right away;</li>
+    <li><b>the spreadsheet with all 16 results</b>: see each AI’s score and cost for each test;</li>
+    <li><b>the ready-to-use prompt</b>: ask your AI to help you run the same comparison on your own work.</li>
+  </ul>
+  <p class="mut">The figures come from OpenAI, the maker of Astra. INEMA organized the results and checked the math. It did not rerun the tests.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+  <p class="kicker">Who it is for</p>
+  <h2>It’s for you if…</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="../assets/quem-contrata.jpg" alt="Small business owner holding her phone in front of an open ledger" loading="lazy" width="760" height="507">
+      <h3>You pay for AI and wonder if you picked the right one</h3>
+      <p>Every new release claims to be the best. You want to see how much your bill would change before you switch.</p>
+      <p class="usa">Use: <b>the comparison tool</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-programa.jpg" alt="Programmer focused on a laptop" loading="lazy" width="760" height="507">
+      <h3>You use AI to write code</h3>
+      <p>The same task can cost $4 or $50. You want to know what you get for your money.</p>
+      <p class="usa">Use: <b>the spreadsheet with all 16 results</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-apresenta.jpg" alt="Teacher beside a chart with colorful bars of different heights" loading="lazy" width="760" height="507">
+      <h3>You need to explain your choice to someone</h3>
+      <p>Maybe it’s your boss, business partner, client, or class. “They say it’s the best” is a hard sell. Show the score and price side by side.</p>
+      <p class="usa">Use: <b>the ready-to-use prompt</b></p></article>
+  </div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+  <figure class="largo topo-sec"><img src="../assets/banner-grade-en.jpg" alt="Pick a test, check the score and price, adjust the quantity, compare all four, and try them on your own work" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">How it works</p>
+  <h2>From test to decision in 3 steps</h2>
+  <p class="sub">Start with the type of work, then look at the score, and check the price last.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Pick the test that matches your work</h3></header>
+      <div class="quem"><span class="tag">You</span><p>Decide whether your work is mostly coding, office work, or a bit of everything.</p></div>
+      <p class="porque"><span>Why</span>An AI can do well on one test and fall behind on another. The cheapest option also varies by test.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>Compare scores and prices side by side</h3></header>
+      <div class="quem"><span class="tag prog">The program</span><p>It multiplies the price per task by the number you entered. It highlights the highest score and the lowest cost separately.</p></div>
+      <p class="porque"><span>Why</span>Combining both numbers to pick a single "winner" hides what you're paying.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>Try it on your own work</h3></header>
+      <div class="quem"><span class="tag ia">The AI</span><p>It takes a real task from your work and gives you an answer. Give two AIs the same task.</p></div>
+      <div class="quem"><span class="tag">You</span><p>Write down what each AI got right and how many minutes you spent fixing its answer.</p></div>
+      <p class="porque"><span>Why</span>The test helps you choose which AIs to try. Use the results from your own work to make the final call.</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+  <p class="kicker">The 4 tests</p>
+  <h2>The same four AI models across four tests</h2>
+  <p class="sub">An AI test uses a fixed set of tasks with rules for scoring them. The score shows how well the AI did. The price shows what each task cost in US dollars.</p>
+  <div class="jeitos-l">
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="6">
+        <div class="ctl"><span>Cost per task (US$)</span><button type="button" data-btn>Pause</button></div>
+        <div class="torres">
+          <div><span class="tv" data-at="1">4.40</span><i data-at="1" style="--h:9%"></i><small>Astra</small></div>
+          <div><span class="tv" data-at="2">5.82</span><i data-at="2" style="--h:12%"></i><small>Gemini</small></div>
+          <div><span class="tv" data-at="3">14.30</span><i data-at="3" style="--h:29%"></i><small>Opus</small></div>
+          <div class="caro"><span class="tv" data-at="4">49.98</span><i data-at="4" style="--h:100%"></i><small>Fable</small></div>
+        </div>
+        <p class="veredito k" data-at="5">Astra scored 67.3%. Fable scored 65.8%.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Test 1</p>
+        <h3>Terminal-Bench 4.1</h3>
+        <p class="bom">This is a coding test. The AI works with files and runs commands on a computer.</p>
+        <p>This is where the most expensive model scored lower than Astra. Fable cost 11 times as much and scored 1.5 points lower. For ten tasks, the bill goes from US$44 to US$499.80.</p>
+        <p class="analogia"><b>Like in everyday life:</b> two mechanics fix the same car. One charges eleven times as much, and the results are nearly the same.</p>
+        <ul class="chips"><li>Highest score goes to Astra</li><li>Lowest cost goes to Astra</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="7">
+        <div class="ctl"><span>Two ways to rank the models</span><button type="button" data-btn>Pause</button></div>
+        <div class="filas2">
+          <div><p class="lbl">By score</p><ol>
+            <li data-at="1" class="as">Astra <b>71.7%</b></li><li data-at="1">Fable <b>70.4%</b></li><li data-at="1" class="ge">Gemini <b>69.8%</b></li><li data-at="1">Opus <b>68.6%</b></li></ol></div>
+          <div><p class="lbl">By cost (US$)</p><ol>
+            <li data-at="3" class="ge">Gemini <b>7.36</b></li><li data-at="3" class="as">Astra <b>15.94</b></li><li data-at="3">Fable <b>17.93</b></li><li data-at="3">Opus <b>24.93</b></li></ol></div>
+        </div>
+        <p class="veredito a" data-at="5">Gemini moves from 3rd to 1st place.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Test 2</p>
+        <h3>Vals Index v2.3</h3>
+        <p class="bom">This test covers tasks you might do at work, including office tasks.</p>
+        <p>Astra scores highest. Gemini costs less than half as much and trails by just 1.9 points. If you do lots of simple tasks, you might pick the cheaper model. If mistakes are costly, you might pay the difference.</p>
+        <p class="analogia"><b>Like in everyday life:</b> when you shop online, switching from “Best Sellers” to “Lowest Price” changes the order. The products stay the same.</p>
+        <ul class="chips"><li>Highest score goes to Astra</li><li>Lowest cost goes to Gemini</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="7">
+        <div class="ctl"><span>How much is 0.4 points worth?</span><button type="button" data-btn>Pause</button></div>
+        <p class="lbl">Scores on a scale from 44% to 49%</p>
+        <div class="regua"><span data-at="1" style="left:8%" class="r-ge"><b></b>44.4</span><span data-at="1" style="left:58%" class="r-op"><b></b>46.9</span><span data-at="2" style="left:80%" class="r-as"><b></b>48.4</span><span data-at="3" style="left:92%" class="r-fa"><b></b>48.8</span></div>
+        <div class="troca"><p data-at="4">Astra<strong>48.4%</strong><em>US$7.78</em></p><p data-at="5">Fable<strong>48.8%</strong><em>US$43.37</em></p></div>
+        <p class="veredito a" data-at="6">You pay US$35.59 more per task for 0.4 extra points.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Test 3</p>
+        <h3>FrontierCode-AA 2.0</h3>
+        <p class="bom">This is another coding test. Every model scores lower here.</p>
+        <p>Fable wins this one by 0.4 points. It costs more than five times as much per task as Astra. The two coding tests have different winners, so it helps to look at both.</p>
+        <p class="analogia"><b>Like in everyday life:</b> you pay five times the fare to get there two minutes earlier. Some days, that’s worth it. Most days, you’d save the money.</p>
+        <ul class="chips"><li>Highest score goes to Fable</li><li>Lowest cost goes to Astra</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="6">
+        <div class="ctl"><span>Score and cost on one chart</span><button type="button" data-btn>Pause</button></div>
+        <svg class="mapa" viewBox="0 0 360 236" role="img" aria-label="Astra scored 64 points and cost US$6.13. Gemini scored 61.5 points and cost US$6.44. Opus scored 59.1 points and cost US$10.04. Fable scored 64.8 points and cost US$26.54.">
+          <path class="eixo" d="M34 14V196H350"/><text x="34" y="226" class="ex">lower cost</text><text x="350" y="226" text-anchor="end" class="ex">higher cost</text><text x="42" y="22" class="ex">higher score</text>
+          <g data-at="1" class="m-as"><circle cx="78" cy="62" r="9"/><text x="93" y="60">Astra 64.0</text></g>
+          <g data-at="2"><circle cx="82" cy="122" r="9"/><text x="97" y="128">Gemini 61.5</text></g>
+          <g data-at="3"><circle cx="124" cy="178" r="9"/><text x="139" y="184">Opus 59.1</text></g>
+          <g data-at="4" class="m-fa"><circle cx="316" cy="43" r="9"/><text x="301" y="49" text-anchor="end">Fable 64.8</text></g>
+        </svg>
+        <p class="veredito k" data-at="5">The farther up and to the left, the better the value.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Test 4</p>
+        <h3>AA Intelligence Index v5.0.2</h3>
+        <p class="bom">This test measures how well each model handles a mix of tasks.</p>
+        <p>This test reports scores in points. It would be wrong to read 64 points as “64% correct.” Fable scores 0.8 points higher than Astra. It costs US$26.54 per task, compared with US$6.13 for Astra.</p>
+        <p class="analogia"><b>Like in everyday life:</b> a report card average combines grades from several subjects. It gives you a sense of how the student is doing overall. To see how they’re doing in math, check their math grade.</p>
+        <ul class="chips"><li>Highest score goes to Fable</li><li>Lowest cost goes to Astra</li><li>Scores shown in points</li></ul>
+      </div>
+    </article>
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th>Score and cost per task</th><th>GPT-6.3 Astra</th><th>Claude Opus 5.5</th><th>Claude Fable 5.2</th><th>Gemini 4 Neon</th></tr></thead>
+    <tbody>
+      <tr><th>Terminal-Bench 4.1</th><td><b>67.3%</b><br><b>US$4.40</b></td><td>65.8%<br>US$14.30</td><td>65.8%<br>US$49.98</td><td>61.2%<br>US$5.82</td></tr>
+      <tr><th>Vals Index v2.3</th><td><b>71.7%</b><br>US$15.94</td><td>68.6%<br>US$24.93</td><td>70.4%<br>US$17.93</td><td>69.8%<br><b>US$7.36</b></td></tr>
+      <tr><th>FrontierCode-AA 2.0</th><td>48.4%<br><b>US$7.78</b></td><td>46.9%<br>US$13.46</td><td><b>48.8%</b><br>US$43.37</td><td>44.4%<br>US$8.65</td></tr>
+      <tr><th>AA Intelligence Index</th><td>64.0 points<br><b>US$6.13</b></td><td>59.1 points<br>US$10.04</td><td><b>64.8 points</b><br>US$26.54</td><td>61.5 points<br>US$6.44</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="mut leg">Bold text marks the highest score and lowest cost on each test. The figures come from <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI’s announcement</a>.</p>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Important questions</p>
+  <h2>Two questions before switching AI tools</h2>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>1</span>So is Astra the best choice?</h3>
+  <p class="sub">It depends on the test. Astra scores highest on two of the four and costs the least on three.</p>
+  <div class="duas">
+    <figure class="q-img"><img src="../assets/questao-prova.jpg" alt="The same runners on two different tracks" loading="lazy" width="1000" height="667"></figure>
+    <div class="bloco">
+      <h3>What matters when you decide</h3>
+      <ul class="lista sim">
+        <li><div><strong>Astra’s maker published the table.</strong><span>The numbers are useful, but the company chose which ones to show.</span></div></li>
+        <li><div><strong>A small difference may disappear in your own work.</strong><span>Scoring one point higher on a test doesn’t guarantee one more correct answer on the job.</span></div></li>
+        <li><div><strong>Your time costs money, too.</strong><span>A cheap answer gets expensive if it takes an hour to fix.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Like in everyday life:</b> the runner who wins on a flat track might lose a hurdles race. Think about the kind of race you run.</p>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>2</span>Can I use this price to figure out what my subscription will cost?</h3>
+  <p class="sub">No. The table shows what you pay per use. With a subscription, you pay a fixed fee and have a usage limit.</p>
+  <div class="duas">
+    <figure class="q-img"><img src="../assets/questao-assinatura.jpg" alt="A fuel gauge next to a stack of coins" loading="lazy" width="1000" height="667"></figure>
+    <div class="bloco">
+      <h3>How to compare subscriptions</h3>
+      <ul class="lista sim">
+        <li><div><strong>Count the results you accepted that month.</strong><span>Divide the monthly fee by the number of tasks completed successfully.</span></div></li>
+        <li><div><strong>Check when you hit the usage limit.</strong><span>If the AI cuts you off midweek, factor that in.</span></div></li>
+        <li><div><strong>Try the same task with both plans.</strong><span>Use the same request and materials, and judge the results by the same standard.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Like in everyday life:</b> a taxi’s rate per kilometer doesn’t tell you whether your monthly bus pass is worth it. The math is different.</p>
+  </div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Before you install</p>
+  <h2>What you need and what the kit can't promise</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>You’ll need</h3>
+      <ul class="lista sim">
+        <li><div><strong>To compare results: a web browser.</strong><span>It works on your phone. You don’t need an account or a key for a paid service.</span></div></li>
+        <li><div><strong>To test with your own work: two AI tools.</strong><span>You can use the tools and subscriptions you already have.</span></div></li>
+        <li><div><strong>A task you know how to grade.</strong><span>You need to know the right answer to score the results.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>What the kit can't promise</h3>
+      <ul class="lista">
+        <li><div><strong>Running all four AI tools on this page.</strong><span>The comparison tool uses published results. It has no connection to the AI tools.</span></div></li>
+        <li><div><strong>Predicting your bill.</strong><span>The estimate uses the average cost from the test. Your task may be bigger or smaller.</span></div></li>
+        <li><div><strong>Staying current forever.</strong><span>Prices and models change. These numbers are from 12/12/2026.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">In practice</p>
+  <h2>See how it compares for your work</h2>
+  <ol class="tres">
+    <li><p><a href="../../kit/">Open the comparison tool</a>, choose the test closest to your work, and enter how many tasks you do each month.</p></li>
+    <li><p>Download the <a href="../../kit/comparativo.csv">spreadsheet with all 16 results</a>. Open the AI you already use, like ChatGPT or Claude. Attach the spreadsheet and paste the prompt below.</p></li>
+    <li><p>Try the same task with two AI tools. Write down what each one got right and how many minutes you spent fixing its work. <strong>Switch only if you see a difference in your own test.</strong></p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>This prompt is for the AI. Just copy it.</p>
+      <button class="btn" id="copiar" type="button"><span id="copiarTxt">Copy the prompt</span></button>
+    </div>
+<pre id="pedidoTxt">I'm attaching comparativo.csv, a spreadsheet with scores and costs per task for four AI tools across four tests. OpenAI published these numbers in December 2026.
+
+If the spreadsheet is missing, stop and ask me to attach it. It's in the kit folder at https://github.com/inematds/gpt-astra6.3-geral.
+
+1. Ask what kind of work I do and how many tasks I do each month. Wait for my answer.
+2. Pick the test closest to my work and explain why. If none is a good match, say so.
+3. Make a table with each AI tool's score and estimated cost for my monthly workload. Show which one scored highest and which one costs the least. Don't name an overall winner.
+4. Keep scores in points separate from percentages. Don't present the estimated cost as a subscription price.
+5. Set up a quick test I can run with two AI tools using one of my own tasks. Give me one prompt to use with both, explain what counts as a correct result, and show me where to record how many minutes I spend making fixes.
+6. End with one sentence about what this comparison doesn't prove.
+Use plain language.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3">
+    <div class="bloco"><h3>Want to try it without installing anything?</h3><p class="mut"><a href="../../kit/">Open the comparison tool in your browser</a> (in Portuguese). It starts with ten tasks already entered.</p></div>
+    <div class="bloco"><h3>Where can I download it?</h3><p class="mut">There's no installer. The comparison tool and spreadsheet are in the <a href="https://github.com/inematds/gpt-astra6.3-geral" target="_blank" rel="noopener">github.com/inematds/gpt-astra6.3-geral</a> repository.</p></div>
+    <div class="bloco"><h3>Is it technical?</h3><p class="mut">You'll find the commands and files in the <a href="https://github.com/inematds/gpt-astra6.3-geral/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/gpt-astra6.3-geral/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+  </div>
+</div></div></section>
+
 <!-- VIDEO: explicavideo gpt-astra6.3-geral -->
-<section id="quem"><div class="wrap"><div class="kicker">Who it's for</div><div class="boxgrid"><article class="tile"><h3>AI buyers</h3><p>Budget for ten tasks.</p></article><article class="tile"><h3>AI instructors</h3><p>Compare index points and percentages without mixing scales.</p></article><article class="tile"><h3>Automation builders</h3><p>Use the CSV to repeat the calculation for a different volume.</p></article></div></div></section>
-<section id="passos"><div class="wrap"><div class="kicker">How it works</div><img class="full" src="../assets/banner-grade-en.jpg" alt="Comparison" loading="lazy"><div class="boxgrid"><article class="tile"><h3>01 · Make a prediction</h3><p>Compare programming with professional work. A score on a point scale isn't a success rate.</p></article><article class="tile"><h3>02 · See the result in the kit</h3><p>Choose Terminal-Bench and enter 10. The lowest total is US$44. On Vals, Gemini has the lowest cost.</p></article><article class="tile"><h3>03 · Check the limit</h3><p>Benchmark cost per task, plan limits, and human review time measure different things.</p></article></div></div></section>
-<section id="cenarios"><div class="wrap"><p>Terminal-Bench tests coding in the terminal. Vals measures performance on professional tasks. At ten tasks, Gemini becomes cheaper than Astra.</p><div class="kicker">Two scenarios</div><article class="exp"><svg viewBox="0 0 400 180" role="img" aria-label="Terminal-Bench / Vals"><text class="chart" x="20" y="42" style="font-size:18px">Terminal-Bench · Astra $44</text><rect class="bar" x="20" y="62" data-max="176" height="13" fill="#facc15"/><text class="chart" x="20" y="117" style="font-size:18px">Vals · Gemini $73.60</text><rect class="bar" x="20" y="134" data-max="294.4" height="13" fill="#51c9c2"/></svg><div><h3>Choose a task</h3><p>Compare programming with professional work. A score on a point scale isn't a success rate.</p></div></article><article class="exp"><svg viewBox="0 0 400 160" role="img" aria-label="US$ 440"><text class="chart" x="30" y="60">100 × 4.40 → US$ 440</text><rect class="dot" x="32" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="65" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="98" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="131" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="164" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="197" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="230" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="263" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="296" y="102" width="29" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="329" y="102" width="29" height="23" rx="3" fill="#51c9c2"/></svg><div><h3>Change the volume</h3><p>On Terminal-Bench, ten tasks with Astra cost US$44. A hundred cost US$440. The score stays at 67.3%.</p></div></article><button class="btn ghost" id="pause">Pause</button><table class="tab"><thead><tr><th>Scenario</th><th>Result</th><th>Interpretation</th></tr></thead><tbody><tr><td>10 tasks</td><td>US$44</td><td>Astra</td></tr><tr><td>100 tasks</td><td>US$440</td><td>Astra</td></tr></tbody></table></div></section>
-<section id="mudanca"><div class="wrap"><p>Price per million tokens, or units of text, in the launch pricing table. Change the selection in the comparison tool to check the price of both versions.</p><div class="kicker">What changed between 6.2 and 6.3?</div><p>Across 855 website requests evaluated by OpenAI, reviewers preferred GPT-6.3 Astra’s output to GPT-6.2’s in nearly four out of five comparisons. This measures visual preference. The list price per million tokens remained at US$8 for input and US$40 for output. The same safety evaluation documented cases where the new version kept going beyond what it had been instructed to do. Set a stopping criterion.</p><details><summary>Did the price per token change?</summary><p>In its launch announcement, OpenAI kept GPT-6.2’s pricing and expanded usage on the Plus, Pro, and Business plans. The cost per task also depends on the amount of data processed and the effort involved.</p></details></div></section><section id="importantes"><div class="wrap"><div class="kicker">Key questions</div><h2>Can I convert those dollar amounts into hours on my subscription?</h2><p>Benchmark cost per task, plan limits, and human review time measure different things.</p><p>OpenAI also announces audio and motion understanding and persistent mode in Codex. Media input availability depends on the product. Check the interface before planning a test.</p></div></section>
-<section id="precisa"><div class="wrap"><div class="kicker">Before installing</div><div class="boxgrid"><article class="tile"><h3>What you need</h3><p>An up-to-date browser. The example runs locally and requires no API key.</p></article><article class="tile"><h3>What the kit doesn't promise</h3><p>Results depend on the task and the inputs. The demo doesn't run the model live.</p></article></div></div></section>
-<section id="comecar"><div class="wrap"><div class="kicker">In practice</div><p>Choose Terminal-Bench and enter 10. The lowest total is US$44. On Vals, Gemini has the lowest cost.</p><p><a href="../../kit/comparativo.csv" download>comparativo.csv ↓</a> · Open the CSV file, a plain-text table with comma-separated columns. Attach the file to your prompt when you send it to your assistant.</p><pre id="pedidoTxt">Attach kit/comparativo.csv. Use only the Terminal-Bench 4.1 rows and assume ten tasks per model. Calculate the score and total cost in dollars, identify the leaders, and repeat for Vals. Do not convert the result into a subscription quota.</pre><button class="btn" id="copiar">Copy</button><div class="boxgrid"><article class="tile"><h3>Just want to understand it?</h3><p><a href="../../kit/">Open the kit in Portuguese</a></p></article><article class="tile"><h3>Where can I download it?</h3><p><a href="https://github.com/inematds/gpt-astra6.3-geral">Code and files ↗</a></p></article><article class="tile"><h3>Is it technical?</h3><p><a href="../../PLAYBOOK.en.md">Build from scratch</a></p></article></div></div></section>
-<section id="prova"><div class="wrap"><div class="kicker">Result · 12/12/2026</div><h2>10 tasks · US$44 · Astra</h2><p>100 tasks · US$440 · Astra</p><a href="../../kit/">Check the expected result ↗</a></div></section><section id="perguntas"><div class="wrap"><div class="kicker">Questions</div><details><summary>How do I reproduce it?</summary><p>Choose Terminal-Bench and enter 10. The lowest total is US$44. On Vals, Gemini has the lowest cost.</p></details><details><summary>Data source</summary><p>On Terminal-Bench 4.1, Astra scored 67.3% and Fable scored 65.8%. For ten tasks, the benchmark costs come to US$44 and US$499.80. See what changes when you switch benchmarks.</p><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI · GPT-6.3 Astra</a></details></div></section>
-<section id="serie"><div class="wrap"><div class="kicker">Full series</div><div class="boxgrid"><article class="tile"><h3><a href="https://inematds.github.io/gpt-astra6.3-geral/guia/en/">00 · Comparison ↗</a></h3><p>What does accuracy cost?</p><details><summary>Prompt for the agent</summary><p>Attach kit/comparativo.csv. Use only the Terminal-Bench 4.1 rows and assume ten tasks per model. Calculate the score and total cost in dollars, identify the leaders, and repeat for Vals. Do not convert the result into a subscription quota.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-produtividade/guia/en/">01 · Audit ↗</a></h3><p>Which time is correct?</p><details><summary>Prompt for the agent</summary><p>Read the three fictional notices. Normalize the times, compare the links with the official page, and list only confirmed conflicts. Do not send or edit any messages.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-criatividade/guia/en/">02 · Simulation ↗</a></h3><p>Where does the queue back up?</p><details><summary>Prompt for the agent</summary><p>Create a queue that runs for ten rounds with editable arrivals and capacity. Show the total completed and the queue length. Check that together they account for all arrivals.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-persistencia/guia/en/">03 · Persistence ↗</a></h3><p>What's the wait worth?</p><details><summary>Prompt for the agent</summary><p>Compare two runs with the same deadline and acceptance criterion. Record the time to the first valid result, any corrections, usage data where available, and remaining errors. Do not modify any services.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-inema-lab/guia/en/">04 · INEMA Experiment ↗</a></h3><p>What did the AI notice?</p><details><summary>Prompt for the agent</summary><p>Classify anonymized records using predefined categories. Return one category per ID. Do not read external files or run commands. Flag anything that needs confirmation.</p></details></article></div></div></section></main><footer><div class="wrap"><a href="#top">Back to the top</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a> · INEMA.CLUB / 2026</div></footer>
+
+
+
+<section id="prova"><div class="wrap">
+  <p class="kicker">Measured</p>
+  <h2>What OpenAI’s table shows</h2>
+  <div class="numeros">
+    <div class="numero"><b>US$ 44</b><span>for ten tasks with Astra on Terminal-Bench. It scored 67.3%.</span></div>
+    <div class="numero"><b>US$ 499.80</b><span>for the same ten tasks with Fable. It scored 65.8%.</span></div>
+    <div class="numero"><b>US$ 73.60</b><span>for ten tasks with Gemini on Vals, the lowest cost on that test.</span></div>
+    <div class="numero"><b>2 of 4</b><span>tests where Astra scored highest. Fable led on the other two.</span></div>
+  </div>
+  <p class="sub fonte">OpenAI’s results were reviewed on 13/12/2026 in the <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">GPT-6.3 Astra announcement</a>. INEMA simply multiplied the price by ten. The announcement lists nine tests. The four shown here cover coding, professional work, and general ability. <a href="https://github.com/inematds/gpt-astra6.3-geral/blob/main/kit/comparativo.csv" target="_blank" rel="noopener">Spreadsheet with all 16 results</a>.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Questions</p>
+  <h2>Questions before you get started</h2>
+  <div class="faq">
+    <details><summary>Do I need to know how to code?</summary><p>No. The comparison tool opens in your browser. The ready-to-use prompt lets your AI do the math.</p></details>
+    <details><summary>Does it cost anything?</summary><p>The material is free. To test it with your own work, use the AI tools you already pay for.</p></details>
+    <details><summary>What changed from GPT-6.2 to 6.3?</summary><p>OpenAI says the price per use stayed the same. It also says it tripled how much you can use Astra on Plus, Pro, and Business plans.</p></details>
+    <details><summary>Why only four tests?</summary><p>Four are enough to show how the best choice depends on the test. The other five are in OpenAI’s announcement.</p></details>
+    <details><summary>My AI isn’t on the list. Will this still work?</summary><p>Yes. Run the same task in that AI and in the one you use today. Compare what each got right, what it cost, and how many minutes you spent fixing the results.</p></details>
+    <details><summary>Do costs always scale at the same rate?</summary><p>In the comparison tool, yes. A hundred tasks cost ten times as much as ten tasks. In practice, bigger tasks cost more.</p></details>
+  </div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+  <h2>Do you know how much you pay for each answer that works?</h2>
+  <p>Use the full comparison tool for free online at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>.</p>
+  <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
+  <p class="tresv"><span>From the same series:</span> <a href="https://inematds.github.io/astra63-produtividade/guia/en/">Audit</a><a href="https://inematds.github.io/astra63-criatividade/guia/en/">Simulation</a><a href="https://inematds.github.io/astra63-persistencia/guia/en/">Persistence</a><a href="https://inematds.github.io/astra63-inema-lab/guia/en/">22 Failures Test</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>What does it cost to get it right? · an INEMA kit</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/gpt-astra6.3-geral" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
 <script>
-const T=document.getElementById('tema'),P=document.getElementById('pause'),C=document.getElementById('copiar')
-function theme(v){document.body.classList.toggle('light',v);T.textContent=v?'Dark theme':'Light theme';try{localStorage.setItem('astra-theme',v?'light':'dark')}catch{}}
-try{theme(localStorage.getItem('astra-theme')==='light')}catch{}
-T.onclick=()=>theme(!document.body.classList.contains('light'))
-C.onclick=async()=>{let t=document.getElementById('pedidoTxt');try{await navigator.clipboard.writeText(t.textContent);C.textContent='Copied'}catch{getSelection().selectAllChildren(t);C.textContent='Select and copy the text'}}
-let start=performance.now(),active=!matchMedia('(prefers-reduced-motion: reduce)').matches
-function draw(now){const x=active?Math.min(1,(now-start)%5000/2700):1
-document.querySelectorAll('.bar').forEach(n=>n.setAttribute('width',x*n.dataset.max))
-document.querySelectorAll('.hand').forEach(n=>n.setAttribute('transform','rotate('+x*n.dataset.max+' 336 66)'))
-document.querySelectorAll('.moving').forEach(n=>n.setAttribute('cx',35+x*295))
-document.querySelectorAll('svg').forEach(s=>{let ds=s.querySelectorAll('.dot');ds.forEach((n,j)=>n.style.opacity=j<ds.length*x?1:.1)})
-if(active)requestAnimationFrame(draw)}
-P.onclick=()=>{active=!active;P.textContent=active?'Pause':'Replay';if(active){start=performance.now();requestAnimationFrame(draw)}}
-if(!active)P.textContent='Replay';draw(start)
-</script></body></html>
+var T={"temaClaro": "Light theme", "temaEscuro": "Dark theme", "copiado": "Copied", "avisoCopiado": "Request copied.", "selecione": "Select the text and copy", "pausar": "Pause", "repetir": "Replay"};
+(function(){
+  var K='gpt-astra6.3-geral-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
