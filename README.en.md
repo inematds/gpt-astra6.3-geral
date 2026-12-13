@@ -14,7 +14,11 @@ Read the full guide at **https://inematds.github.io/gpt-astra6.3-geral/guia/en/*
 
 Open the comparison tool in your browser at https://inematds.github.io/gpt-astra6.3-geral/kit/
 
-<!-- VIDEO: gpt-astra6.3-geral -->
+## 🎬 Video
+
+[![Paid 11× more. Got fewer right. (44 s, spoken in Portuguese)](videos/astra63-0s.jpg)](https://inematds.github.io/gpt-astra6.3-geral/videos/)
+
+**[Paid 11× more. Got fewer right. (44 s, spoken in Portuguese)](https://inematds.github.io/gpt-astra6.3-geral/videos/)**
 
 ## Start by pasting this prompt into your AI tool
 

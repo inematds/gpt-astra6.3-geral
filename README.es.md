@@ -16,7 +16,11 @@ Abre el comparador en el navegador: https://inematds.github.io/gpt-astra6.3-gera
 
 El kit está en portugués.
 
-<!-- VIDEO: gpt-astra6.3-geral -->
+## 🎬 Vídeo
+
+[![Pagó 11× más. Acertó menos. (44 s, voz en portugués)](videos/astra63-0s.jpg)](https://inematds.github.io/gpt-astra6.3-geral/videos/)
+
+**[Pagó 11× más. Acertó menos. (44 s, voz en portugués)](https://inematds.github.io/gpt-astra6.3-geral/videos/)**
 
 ## Empieza pegando este pedido en tu IA
 

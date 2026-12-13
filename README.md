@@ -14,7 +14,11 @@ Guia completo: **https://inematds.github.io/gpt-astra6.3-geral/guia/**
 
 Abrir o comparador no navegador: https://inematds.github.io/gpt-astra6.3-geral/kit/
 
-<!-- VIDEO: gpt-astra6.3-geral -->
+## 🎬 Vídeo
+
+[![Pagou 11× mais. Acertou menos. (44 s, fala em português)](videos/astra63-0s.jpg)](https://inematds.github.io/gpt-astra6.3-geral/videos/)
+
+**[Pagou 11× mais. Acertou menos. (44 s, fala em português)](https://inematds.github.io/gpt-astra6.3-geral/videos/)**
 
 ## Comece colando este pedido na sua IA
 
