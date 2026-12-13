@@ -1,6 +1,6 @@
 # Quanto custa acertar? · Quatro IAs na mesma prova
 
-[![Quanto custa acertar? A IA mais cara não foi a que mais acertou](guia/assets/banner.jpg)](https://inematds.github.io/gpt-astra6.3-geral/guia/)
+[![Quanto custa acertar? Uma IA 11 vezes mais cara acertou menos](guia/assets/banner.jpg)](https://inematds.github.io/gpt-astra6.3-geral/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -23,7 +23,7 @@ Anexe a planilha [`kit/comparativo.csv`](kit/comparativo.csv) e cole:
 ```text
 Estou anexando a planilha comparativo.csv, com a nota e o preço por tarefa de quatro IAs em quatro provas. São números publicados pela OpenAI em dezembro de 2026.
 
-Se a planilha não estiver anexada, pare e me peça. Ela está em https://github.com/inematds/gpt-astra6.3-geral, na pasta kit.
+Se a planilha não estiver anexada, pare e me peça. Ela está em https://inematds.github.io/gpt-astra6.3-geral/kit/comparativo.csv
 
 1. Pergunte que tipo de trabalho eu faço e quantas tarefas por mês. Espere a minha resposta.
 2. Escolha a prova mais parecida e diga por quê. Se nenhuma parecer, diga isso.
@@ -61,7 +61,7 @@ Abra http://127.0.0.1:8091/kit/
 | `kit/comparativo.csv` | os 16 resultados: prova, modelo, nota e US$ por tarefa |
 | `guia/` | esta explicação em três idiomas |
 
-Teste: escolha Terminal-Bench 4.1 com 10 tarefas. Ou confira pela planilha:
+Teste: escolha "Programação no computador (Terminal-Bench 4.1)" com 10 tarefas. Ou confira pela planilha:
 
 ```sh
 python3 -c "import csv; [print(r['modelo'], r['nota'], round(float(r['USD_por_tarefa'])*10, 2)) for r in csv.DictReader(open('kit/comparativo.csv')) if 'Terminal' in r['teste']]"
